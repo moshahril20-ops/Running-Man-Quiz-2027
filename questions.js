@@ -1,1656 +1,519 @@
-/* Running Man Quiz 2027 — bank soalan versi baharu */
-/* Struktur serasi: QUESTION_BANK.easy / medium / hard; setiap item ada q, options, correct, level. */
 const QUESTION_BANK = {
-  "easy": [
-  {
-    "q": "Pilih jawapan yang tepat: Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'?",
-    "options": [
-      "Haha",
-      "Yoo Jae-suk",
-      "Kim Jong-kook",
-      "Ji Suk-jin"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Siapakah dua ahli yang menyertai barisan tetap pada 2017?",
-    "options": [
-      "Song Joong-ki dan Lizzy",
-      "Jeon So-min dan Yang Se-chan",
-      "Haha dan Ji Suk-jin",
-      "Kang Gary dan Lee Kwang-soo"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Apakah tujuan utama misi dalam Running Man?",
-    "options": [
-      "Mengundi penonton",
-      "Mengiklankan produk sahaja",
-      "Menentukan jadual siaran",
-      "Menyelesaikan tugasan atau cabaran episod"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017?",
-    "options": [
-      "Jeon So-min",
-      "Song Ji-hyo",
-      "Lizzy",
-      "Jessi"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau?",
-    "options": [
-      "Penguin",
-      "Grasshopper",
-      "Giraffe",
-      "Tiger"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan?",
-    "options": [
-      "Membantu semua peserta",
-      "Menukar lokasi",
-      "Menghentikan rakaman",
-      "Mengkhianati pakatan atau rakan sepasukan"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk?",
-    "options": [
-      "Misi pencarian",
-      "Ujian memandu",
-      "Latihan vokal",
-      "Sidang media"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'?",
-    "options": [
-      "Kim Jong-kook",
-      "Ji Suk-jin",
-      "Yoo Jae-suk",
-      "Haha"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Siapakah dua ahli yang menyertai barisan tetap pada 2017?",
-    "options": [
-      "Haha dan Ji Suk-jin",
-      "Jeon So-min dan Yang Se-chan",
-      "Song Joong-ki dan Lizzy",
-      "Kang Gary dan Lee Kwang-soo"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Apakah tujuan utama misi dalam Running Man?",
-    "options": [
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Menentukan jadual siaran",
-      "Mengiklankan produk sahaja",
-      "Mengundi penonton"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017?",
-    "options": [
-      "Song Ji-hyo",
-      "Jessi",
-      "Lizzy",
-      "Jeon So-min"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau?",
-    "options": [
-      "Grasshopper",
-      "Penguin",
-      "Tiger",
-      "Giraffe"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan?",
-    "options": [
-      "Membantu semua peserta",
-      "Menghentikan rakaman",
-      "Menukar lokasi",
-      "Mengkhianati pakatan atau rakan sepasukan"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk?",
-    "options": [
-      "Latihan vokal",
-      "Misi pencarian",
-      "Sidang media",
-      "Ujian memandu"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'?",
-    "options": [
-      "Kim Jong-kook",
-      "Ji Suk-jin",
-      "Haha",
-      "Yoo Jae-suk"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Siapakah dua ahli yang menyertai barisan tetap pada 2017?",
-    "options": [
-      "Jeon So-min dan Yang Se-chan",
-      "Song Joong-ki dan Lizzy",
-      "Haha dan Ji Suk-jin",
-      "Kang Gary dan Lee Kwang-soo"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Apakah tujuan utama misi dalam Running Man?",
-    "options": [
-      "Menentukan jadual siaran",
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Mengundi penonton",
-      "Mengiklankan produk sahaja"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017?",
-    "options": [
-      "Song Ji-hyo",
-      "Lizzy",
-      "Jeon So-min",
-      "Jessi"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau?",
-    "options": [
-      "Penguin",
-      "Giraffe",
-      "Tiger",
-      "Grasshopper"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan?",
-    "options": [
-      "Menghentikan rakaman",
-      "Membantu semua peserta",
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Menukar lokasi"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk?",
-    "options": [
-      "Ujian memandu",
-      "Misi pencarian",
-      "Sidang media",
-      "Latihan vokal"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'?",
-    "options": [
-      "Yoo Jae-suk",
-      "Haha",
-      "Kim Jong-kook",
-      "Ji Suk-jin"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Siapakah dua ahli yang menyertai barisan tetap pada 2017?",
-    "options": [
-      "Kang Gary dan Lee Kwang-soo",
-      "Song Joong-ki dan Lizzy",
-      "Jeon So-min dan Yang Se-chan",
-      "Haha dan Ji Suk-jin"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Apakah tujuan utama misi dalam Running Man?",
-    "options": [
-      "Menentukan jadual siaran",
-      "Mengiklankan produk sahaja",
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Mengundi penonton"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017?",
-    "options": [
-      "Lizzy",
-      "Jeon So-min",
-      "Song Ji-hyo",
-      "Jessi"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau?",
-    "options": [
-      "Giraffe",
-      "Tiger",
-      "Grasshopper",
-      "Penguin"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan?",
-    "options": [
-      "Menukar lokasi",
-      "Membantu semua peserta",
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Menghentikan rakaman"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk?",
-    "options": [
-      "Misi pencarian",
-      "Latihan vokal",
-      "Sidang media",
-      "Ujian memandu"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'?",
-    "options": [
-      "Haha",
-      "Kim Jong-kook",
-      "Yoo Jae-suk",
-      "Ji Suk-jin"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Siapakah dua ahli yang menyertai barisan tetap pada 2017?",
-    "options": [
-      "Kang Gary dan Lee Kwang-soo",
-      "Jeon So-min dan Yang Se-chan",
-      "Song Joong-ki dan Lizzy",
-      "Haha dan Ji Suk-jin"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Apakah tujuan utama misi dalam Running Man?",
-    "options": [
-      "Mengundi penonton",
-      "Mengiklankan produk sahaja",
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Menentukan jadual siaran"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017?",
-    "options": [
-      "Lizzy",
-      "Jeon So-min",
-      "Jessi",
-      "Song Ji-hyo"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau?",
-    "options": [
-      "Tiger",
-      "Giraffe",
-      "Grasshopper",
-      "Penguin"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan?",
-    "options": [
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Menukar lokasi",
-      "Membantu semua peserta",
-      "Menghentikan rakaman"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk?",
-    "options": [
-      "Latihan vokal",
-      "Misi pencarian",
-      "Sidang media",
-      "Ujian memandu"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'?",
-    "options": [
-      "Ji Suk-jin",
-      "Yoo Jae-suk",
-      "Kim Jong-kook",
-      "Haha"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Siapakah dua ahli yang menyertai barisan tetap pada 2017?",
-    "options": [
-      "Haha dan Ji Suk-jin",
-      "Kang Gary dan Lee Kwang-soo",
-      "Jeon So-min dan Yang Se-chan",
-      "Song Joong-ki dan Lizzy"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Apakah tujuan utama misi dalam Running Man?",
-    "options": [
-      "Mengundi penonton",
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Mengiklankan produk sahaja",
-      "Menentukan jadual siaran"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017?",
-    "options": [
-      "Song Ji-hyo",
-      "Jessi",
-      "Jeon So-min",
-      "Lizzy"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau?",
-    "options": [
-      "Giraffe",
-      "Tiger",
-      "Penguin",
-      "Grasshopper"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan?",
-    "options": [
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Menghentikan rakaman",
-      "Membantu semua peserta",
-      "Menukar lokasi"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk?",
-    "options": [
-      "Sidang media",
-      "Latihan vokal",
-      "Misi pencarian",
-      "Ujian memandu"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'?",
-    "options": [
-      "Yoo Jae-suk",
-      "Haha",
-      "Kim Jong-kook",
-      "Ji Suk-jin"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Siapakah dua ahli yang menyertai barisan tetap pada 2017?",
-    "options": [
-      "Song Joong-ki dan Lizzy",
-      "Haha dan Ji Suk-jin",
-      "Kang Gary dan Lee Kwang-soo",
-      "Jeon So-min dan Yang Se-chan"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Apakah tujuan utama misi dalam Running Man?",
-    "options": [
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Mengundi penonton",
-      "Menentukan jadual siaran",
-      "Mengiklankan produk sahaja"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017?",
-    "options": [
-      "Jeon So-min",
-      "Song Ji-hyo",
-      "Lizzy",
-      "Jessi"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau?",
-    "options": [
-      "Tiger",
-      "Penguin",
-      "Grasshopper",
-      "Giraffe"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan?",
-    "options": [
-      "Menghentikan rakaman",
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Membantu semua peserta",
-      "Menukar lokasi"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk?",
-    "options": [
-      "Ujian memandu",
-      "Sidang media",
-      "Latihan vokal",
-      "Misi pencarian"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'?",
-    "options": [
-      "Kim Jong-kook",
-      "Haha",
-      "Yoo Jae-suk",
-      "Ji Suk-jin"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Siapakah dua ahli yang menyertai barisan tetap pada 2017?",
-    "options": [
-      "Song Joong-ki dan Lizzy",
-      "Haha dan Ji Suk-jin",
-      "Kang Gary dan Lee Kwang-soo",
-      "Jeon So-min dan Yang Se-chan"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Apakah tujuan utama misi dalam Running Man?",
-    "options": [
-      "Mengundi penonton",
-      "Menentukan jadual siaran",
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Mengiklankan produk sahaja"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017?",
-    "options": [
-      "Song Ji-hyo",
-      "Lizzy",
-      "Jessi",
-      "Jeon So-min"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau?",
-    "options": [
-      "Giraffe",
-      "Tiger",
-      "Penguin",
-      "Grasshopper"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan?",
-    "options": [
-      "Menghentikan rakaman",
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Membantu semua peserta",
-      "Menukar lokasi"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk?",
-    "options": [
-      "Sidang media",
-      "Misi pencarian",
-      "Ujian memandu",
-      "Latihan vokal"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'?",
-    "options": [
-      "Haha",
-      "Ji Suk-jin",
-      "Yoo Jae-suk",
-      "Kim Jong-kook"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Siapakah dua ahli yang menyertai barisan tetap pada 2017?",
-    "options": [
-      "Jeon So-min dan Yang Se-chan",
-      "Haha dan Ji Suk-jin",
-      "Song Joong-ki dan Lizzy",
-      "Kang Gary dan Lee Kwang-soo"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Apakah tujuan utama misi dalam Running Man?",
-    "options": [
-      "Mengiklankan produk sahaja",
-      "Menentukan jadual siaran",
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Mengundi penonton"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017?",
-    "options": [
-      "Song Ji-hyo",
-      "Lizzy",
-      "Jessi",
-      "Jeon So-min"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau?",
-    "options": [
-      "Tiger",
-      "Giraffe",
-      "Grasshopper",
-      "Penguin"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan?",
-    "options": [
-      "Membantu semua peserta",
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Menukar lokasi",
-      "Menghentikan rakaman"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk?",
-    "options": [
-      "Misi pencarian",
-      "Ujian memandu",
-      "Latihan vokal",
-      "Sidang media"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'?",
-    "options": [
-      "Haha",
-      "Kim Jong-kook",
-      "Yoo Jae-suk",
-      "Ji Suk-jin"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Siapakah dua ahli yang menyertai barisan tetap pada 2017?",
-    "options": [
-      "Jeon So-min dan Yang Se-chan",
-      "Kang Gary dan Lee Kwang-soo",
-      "Song Joong-ki dan Lizzy",
-      "Haha dan Ji Suk-jin"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Apakah tujuan utama misi dalam Running Man?",
-    "options": [
-      "Menentukan jadual siaran",
-      "Mengiklankan produk sahaja",
-      "Mengundi penonton",
-      "Menyelesaikan tugasan atau cabaran episod"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017?",
-    "options": [
-      "Jessi",
-      "Song Ji-hyo",
-      "Jeon So-min",
-      "Lizzy"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau?",
-    "options": [
-      "Giraffe",
-      "Grasshopper",
-      "Tiger",
-      "Penguin"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan?",
-    "options": [
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Menukar lokasi",
-      "Menghentikan rakaman",
-      "Membantu semua peserta"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk?",
-    "options": [
-      "Misi pencarian",
-      "Latihan vokal",
-      "Ujian memandu",
-      "Sidang media"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'? (Soalan variasi 71)",
-    "options": [
-      "Yoo Jae-suk",
-      "Ji Suk-jin",
-      "Haha",
-      "Kim Jong-kook"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Siapakah dua ahli yang menyertai barisan tetap pada 2017? (Soalan variasi 72)",
-    "options": [
-      "Haha dan Ji Suk-jin",
-      "Kang Gary dan Lee Kwang-soo",
-      "Jeon So-min dan Yang Se-chan",
-      "Song Joong-ki dan Lizzy"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Apakah tujuan utama misi dalam Running Man? (Soalan variasi 73)",
-    "options": [
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Menentukan jadual siaran",
-      "Mengundi penonton",
-      "Mengiklankan produk sahaja"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017? (Soalan variasi 74)",
-    "options": [
-      "Jessi",
-      "Lizzy",
-      "Song Ji-hyo",
-      "Jeon So-min"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau? (Soalan variasi 75)",
-    "options": [
-      "Penguin",
-      "Giraffe",
-      "Tiger",
-      "Grasshopper"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan? (Soalan variasi 76)",
-    "options": [
-      "Membantu semua peserta",
-      "Menukar lokasi",
-      "Menghentikan rakaman",
-      "Mengkhianati pakatan atau rakan sepasukan"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk? (Soalan variasi 77)",
-    "options": [
-      "Misi pencarian",
-      "Sidang media",
-      "Ujian memandu",
-      "Latihan vokal"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'? (Soalan variasi 78)",
-    "options": [
-      "Kim Jong-kook",
-      "Haha",
-      "Ji Suk-jin",
-      "Yoo Jae-suk"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Siapakah dua ahli yang menyertai barisan tetap pada 2017? (Soalan variasi 79)",
-    "options": [
-      "Jeon So-min dan Yang Se-chan",
-      "Song Joong-ki dan Lizzy",
-      "Haha dan Ji Suk-jin",
-      "Kang Gary dan Lee Kwang-soo"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Apakah tujuan utama misi dalam Running Man? (Soalan variasi 80)",
-    "options": [
-      "Mengundi penonton",
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Menentukan jadual siaran",
-      "Mengiklankan produk sahaja"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017? (Soalan variasi 81)",
-    "options": [
-      "Jessi",
-      "Jeon So-min",
-      "Song Ji-hyo",
-      "Lizzy"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau? (Soalan variasi 82)",
-    "options": [
-      "Grasshopper",
-      "Tiger",
-      "Penguin",
-      "Giraffe"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan? (Soalan variasi 83)",
-    "options": [
-      "Menukar lokasi",
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Membantu semua peserta",
-      "Menghentikan rakaman"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk? (Soalan variasi 84)",
-    "options": [
-      "Misi pencarian",
-      "Sidang media",
-      "Ujian memandu",
-      "Latihan vokal"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'? (Soalan variasi 85)",
-    "options": [
-      "Kim Jong-kook",
-      "Haha",
-      "Ji Suk-jin",
-      "Yoo Jae-suk"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Siapakah dua ahli yang menyertai barisan tetap pada 2017? (Soalan variasi 86)",
-    "options": [
-      "Kang Gary dan Lee Kwang-soo",
-      "Haha dan Ji Suk-jin",
-      "Jeon So-min dan Yang Se-chan",
-      "Song Joong-ki dan Lizzy"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Apakah tujuan utama misi dalam Running Man? (Soalan variasi 87)",
-    "options": [
-      "Mengundi penonton",
-      "Mengiklankan produk sahaja",
-      "Menentukan jadual siaran",
-      "Menyelesaikan tugasan atau cabaran episod"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017? (Soalan variasi 88)",
-    "options": [
-      "Jeon So-min",
-      "Song Ji-hyo",
-      "Jessi",
-      "Lizzy"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau? (Soalan variasi 89)",
-    "options": [
-      "Penguin",
-      "Giraffe",
-      "Tiger",
-      "Grasshopper"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan? (Soalan variasi 90)",
-    "options": [
-      "Menukar lokasi",
-      "Membantu semua peserta",
-      "Menghentikan rakaman",
-      "Mengkhianati pakatan atau rakan sepasukan"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk? (Soalan variasi 91)",
-    "options": [
-      "Ujian memandu",
-      "Sidang media",
-      "Latihan vokal",
-      "Misi pencarian"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'? (Soalan variasi 92)",
-    "options": [
-      "Haha",
-      "Ji Suk-jin",
-      "Kim Jong-kook",
-      "Yoo Jae-suk"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Siapakah dua ahli yang menyertai barisan tetap pada 2017? (Soalan variasi 93)",
-    "options": [
-      "Haha dan Ji Suk-jin",
-      "Jeon So-min dan Yang Se-chan",
-      "Kang Gary dan Lee Kwang-soo",
-      "Song Joong-ki dan Lizzy"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Apakah tujuan utama misi dalam Running Man? (Soalan variasi 94)",
-    "options": [
-      "Menentukan jadual siaran",
-      "Mengundi penonton",
-      "Mengiklankan produk sahaja",
-      "Menyelesaikan tugasan atau cabaran episod"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017? (Soalan variasi 95)",
-    "options": [
-      "Jeon So-min",
-      "Song Ji-hyo",
-      "Lizzy",
-      "Jessi"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau? (Soalan variasi 96)",
-    "options": [
-      "Grasshopper",
-      "Penguin",
-      "Giraffe",
-      "Tiger"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan? (Soalan variasi 97)",
-    "options": [
-      "Menukar lokasi",
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Membantu semua peserta",
-      "Menghentikan rakaman"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk? (Soalan variasi 98)",
-    "options": [
-      "Ujian memandu",
-      "Sidang media",
-      "Latihan vokal",
-      "Misi pencarian"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'? (Soalan variasi 99)",
-    "options": [
-      "Kim Jong-kook",
-      "Haha",
-      "Yoo Jae-suk",
-      "Ji Suk-jin"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Siapakah dua ahli yang menyertai barisan tetap pada 2017? (Soalan variasi 100)",
-    "options": [
-      "Jeon So-min dan Yang Se-chan",
-      "Haha dan Ji Suk-jin",
-      "Song Joong-ki dan Lizzy",
-      "Kang Gary dan Lee Kwang-soo"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Apakah tujuan utama misi dalam Running Man? (Soalan variasi 101)",
-    "options": [
-      "Menentukan jadual siaran",
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Mengundi penonton",
-      "Mengiklankan produk sahaja"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017? (Soalan variasi 102)",
-    "options": [
-      "Song Ji-hyo",
-      "Jeon So-min",
-      "Lizzy",
-      "Jessi"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau? (Soalan variasi 103)",
-    "options": [
-      "Tiger",
-      "Penguin",
-      "Grasshopper",
-      "Giraffe"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan? (Soalan variasi 104)",
-    "options": [
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Membantu semua peserta",
-      "Menukar lokasi",
-      "Menghentikan rakaman"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk? (Soalan variasi 105)",
-    "options": [
-      "Latihan vokal",
-      "Sidang media",
-      "Ujian memandu",
-      "Misi pencarian"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'? (Soalan variasi 106)",
-    "options": [
-      "Ji Suk-jin",
-      "Kim Jong-kook",
-      "Haha",
-      "Yoo Jae-suk"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Siapakah dua ahli yang menyertai barisan tetap pada 2017? (Soalan variasi 107)",
-    "options": [
-      "Kang Gary dan Lee Kwang-soo",
-      "Haha dan Ji Suk-jin",
-      "Song Joong-ki dan Lizzy",
-      "Jeon So-min dan Yang Se-chan"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Apakah tujuan utama misi dalam Running Man? (Soalan variasi 108)",
-    "options": [
-      "Menentukan jadual siaran",
-      "Mengiklankan produk sahaja",
-      "Mengundi penonton",
-      "Menyelesaikan tugasan atau cabaran episod"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017? (Soalan variasi 109)",
-    "options": [
-      "Jeon So-min",
-      "Jessi",
-      "Song Ji-hyo",
-      "Lizzy"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau? (Soalan variasi 110)",
-    "options": [
-      "Penguin",
-      "Giraffe",
-      "Grasshopper",
-      "Tiger"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan? (Soalan variasi 111)",
-    "options": [
-      "Menghentikan rakaman",
-      "Membantu semua peserta",
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Menukar lokasi"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk? (Soalan variasi 112)",
-    "options": [
-      "Misi pencarian",
-      "Ujian memandu",
-      "Sidang media",
-      "Latihan vokal"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'? (Soalan variasi 113)",
-    "options": [
-      "Haha",
-      "Ji Suk-jin",
-      "Yoo Jae-suk",
-      "Kim Jong-kook"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Siapakah dua ahli yang menyertai barisan tetap pada 2017? (Soalan variasi 114)",
-    "options": [
-      "Jeon So-min dan Yang Se-chan",
-      "Song Joong-ki dan Lizzy",
-      "Haha dan Ji Suk-jin",
-      "Kang Gary dan Lee Kwang-soo"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Apakah tujuan utama misi dalam Running Man? (Soalan variasi 115)",
-    "options": [
-      "Mengundi penonton",
-      "Menentukan jadual siaran",
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Mengiklankan produk sahaja"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017? (Soalan variasi 116)",
-    "options": [
-      "Lizzy",
-      "Song Ji-hyo",
-      "Jeon So-min",
-      "Jessi"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau? (Soalan variasi 117)",
-    "options": [
-      "Giraffe",
-      "Tiger",
-      "Grasshopper",
-      "Penguin"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan? (Soalan variasi 118)",
-    "options": [
-      "Menukar lokasi",
-      "Membantu semua peserta",
-      "Menghentikan rakaman",
-      "Mengkhianati pakatan atau rakan sepasukan"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk? (Soalan variasi 119)",
-    "options": [
-      "Sidang media",
-      "Ujian memandu",
-      "Latihan vokal",
-      "Misi pencarian"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'? (Soalan variasi 120)",
-    "options": [
-      "Kim Jong-kook",
-      "Haha",
-      "Ji Suk-jin",
-      "Yoo Jae-suk"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Siapakah dua ahli yang menyertai barisan tetap pada 2017? (Soalan variasi 121)",
-    "options": [
-      "Song Joong-ki dan Lizzy",
-      "Kang Gary dan Lee Kwang-soo",
-      "Haha dan Ji Suk-jin",
-      "Jeon So-min dan Yang Se-chan"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Apakah tujuan utama misi dalam Running Man? (Soalan variasi 122)",
-    "options": [
-      "Menentukan jadual siaran",
-      "Mengundi penonton",
-      "Mengiklankan produk sahaja",
-      "Menyelesaikan tugasan atau cabaran episod"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017? (Soalan variasi 123)",
-    "options": [
-      "Lizzy",
-      "Jeon So-min",
-      "Song Ji-hyo",
-      "Jessi"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau? (Soalan variasi 124)",
-    "options": [
-      "Giraffe",
-      "Tiger",
-      "Penguin",
-      "Grasshopper"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan? (Soalan variasi 125)",
-    "options": [
-      "Menghentikan rakaman",
-      "Menukar lokasi",
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Membantu semua peserta"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk? (Soalan variasi 126)",
-    "options": [
-      "Latihan vokal",
-      "Ujian memandu",
-      "Misi pencarian",
-      "Sidang media"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'? (Soalan variasi 127)",
-    "options": [
-      "Ji Suk-jin",
-      "Kim Jong-kook",
-      "Haha",
-      "Yoo Jae-suk"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Siapakah dua ahli yang menyertai barisan tetap pada 2017? (Soalan variasi 128)",
-    "options": [
-      "Haha dan Ji Suk-jin",
-      "Song Joong-ki dan Lizzy",
-      "Jeon So-min dan Yang Se-chan",
-      "Kang Gary dan Lee Kwang-soo"
-    ],
-    "correct": 2,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Apakah tujuan utama misi dalam Running Man? (Soalan variasi 129)",
-    "options": [
-      "Menentukan jadual siaran",
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Mengundi penonton",
-      "Mengiklankan produk sahaja"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017? (Soalan variasi 130)",
-    "options": [
-      "Song Ji-hyo",
-      "Jeon So-min",
-      "Jessi",
-      "Lizzy"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau? (Soalan variasi 131)",
-    "options": [
-      "Giraffe",
-      "Tiger",
-      "Penguin",
-      "Grasshopper"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan? (Soalan variasi 132)",
-    "options": [
-      "Menukar lokasi",
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Menghentikan rakaman",
-      "Membantu semua peserta"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk? (Soalan variasi 133)",
-    "options": [
-      "Latihan vokal",
-      "Ujian memandu",
-      "Sidang media",
-      "Misi pencarian"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'? (Soalan variasi 134)",
-    "options": [
-      "Yoo Jae-suk",
-      "Ji Suk-jin",
-      "Kim Jong-kook",
-      "Haha"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Siapakah dua ahli yang menyertai barisan tetap pada 2017? (Soalan variasi 135)",
-    "options": [
-      "Haha dan Ji Suk-jin",
-      "Song Joong-ki dan Lizzy",
-      "Kang Gary dan Lee Kwang-soo",
-      "Jeon So-min dan Yang Se-chan"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Apakah tujuan utama misi dalam Running Man? (Soalan variasi 136)",
-    "options": [
-      "Menentukan jadual siaran",
-      "Mengundi penonton",
-      "Mengiklankan produk sahaja",
-      "Menyelesaikan tugasan atau cabaran episod"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017? (Soalan variasi 137)",
-    "options": [
-      "Jeon So-min",
-      "Lizzy",
-      "Song Ji-hyo",
-      "Jessi"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau? (Soalan variasi 138)",
-    "options": [
-      "Grasshopper",
-      "Giraffe",
-      "Tiger",
-      "Penguin"
-    ],
-    "correct": 0,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan? (Soalan variasi 139)",
-    "options": [
-      "Membantu semua peserta",
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Menukar lokasi",
-      "Menghentikan rakaman"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk? (Soalan variasi 140)",
-    "options": [
-      "Ujian memandu",
-      "Latihan vokal",
-      "Sidang media",
-      "Misi pencarian"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Pilih jawapan yang tepat: Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'? (Soalan variasi 141)",
-    "options": [
-      "Haha",
-      "Ji Suk-jin",
-      "Kim Jong-kook",
-      "Yoo Jae-suk"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Dalam konteks Running Man, Siapakah dua ahli yang menyertai barisan tetap pada 2017? (Soalan variasi 142)",
-    "options": [
-      "Kang Gary dan Lee Kwang-soo",
-      "Jeon So-min dan Yang Se-chan",
-      "Haha dan Ji Suk-jin",
-      "Song Joong-ki dan Lizzy"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Antara pilihan berikut, jawapan manakah betul? Apakah tujuan utama misi dalam Running Man? (Soalan variasi 143)",
-    "options": [
-      "Menentukan jadual siaran",
-      "Mengiklankan produk sahaja",
-      "Mengundi penonton",
-      "Menyelesaikan tugasan atau cabaran episod"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Uji ingatan anda: Siapakah ahli yang terkenal dengan aksi spontan dan humor pelik selepas menyertai pada 2017? (Soalan variasi 144)",
-    "options": [
-      "Jessi",
-      "Jeon So-min",
-      "Song Ji-hyo",
-      "Lizzy"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Soalan Running Man: Apakah nama gelaran Yoo Jae-suk yang merujuk kepada serangga hijau? (Soalan variasi 145)",
-    "options": [
-      "Giraffe",
-      "Tiger",
-      "Penguin",
-      "Grasshopper"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Kenal pasti fakta yang betul. Apakah maksud 'betrayal' yang sering muncul dalam strategi permainan? (Soalan variasi 146)",
-    "options": [
-      "Menukar lokasi",
-      "Mengkhianati pakatan atau rakan sepasukan",
-      "Membantu semua peserta",
-      "Menghentikan rakaman"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Untuk peminat Running Man, Apakah nama acara apabila ahli perlu mencari dan mengumpul petunjuk? (Soalan variasi 147)",
-    "options": [
-      "Sidang media",
-      "Ujian memandu",
-      "Latihan vokal",
-      "Misi pencarian"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Jawab berdasarkan pengetahuan anda: Siapakah pengacara utama Running Man yang sering digelar 'Yoo-ruce Willis'? (Soalan variasi 148)",
-    "options": [
-      "Ji Suk-jin",
-      "Kim Jong-kook",
-      "Haha",
-      "Yoo Jae-suk"
-    ],
-    "correct": 3,
-    "level": "Mudah"
-  },
-  {
-    "q": "Manakah jawapan paling tepat? Siapakah dua ahli yang menyertai barisan tetap pada 2017? (Soalan variasi 149)",
-    "options": [
-      "Song Joong-ki dan Lizzy",
-      "Jeon So-min dan Yang Se-chan",
-      "Haha dan Ji Suk-jin",
-      "Kang Gary dan Lee Kwang-soo"
-    ],
-    "correct": 1,
-    "level": "Mudah"
-  },
-  {
-    "q": "Cabaran kuiz: Apakah tujuan utama misi dalam Running Man? (Soalan variasi 150)",
-    "options": [
-      "Menyelesaikan tugasan atau cabaran episod",
-      "Mengiklankan produk sahaja",
-      "Mengundi penonton",
-      "Menentukan jadual siaran"
-    ],
-    "correct": 0,
-    "level": "Mudah"
+easy: [
+  {
+    q: "Running Man mula ditayangkan pada tahun berapa?",
+    options: ["2008", "2010", "2012", "2015"],
+    answer: 1
+  },
+  {
+    q: "Running Man berasal dari negara mana?",
+    options: ["Jepun", "Korea Selatan", "China", "Thailand"],
+    answer: 1
+  },
+  {
+    q: "Running Man disiarkan oleh stesen televisyen mana?",
+    options: ["SBS", "KBS", "MBC", "JTBC"],
+    answer: 0
+  },
+  {
+    q: "Running Man tergolong dalam jenis rancangan apa?",
+    options: ["Variety show", "Drama bersiri", "Berita", "Dokumentari"],
+    answer: 0
+  },
+  {
+    q: "Apakah bahasa utama yang digunakan dalam rancangan ini?",
+    options: ["Korea", "Jepun", "Mandarin", "Thai"],
+    answer: 0
+  },
+  {
+    q: "Apakah ibu negara Korea Selatan?",
+    options: ["Seoul", "Busan", "Incheon", "Daegu"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama Inggeris rancangan ini?",
+    options: ["Running Man", "Run Together", "Running Star", "Man Running"],
+    answer: 0
+  },
+  {
+    q: "Apakah benda yang sering digunakan dalam permainan tag nama?",
+    options: ["Tag nama", "Topi", "Payung", "Jam"],
+    answer: 0
+  },
+  {
+    q: "Apakah matlamat biasa dalam misi Running Man?",
+    options: ["Menyelesaikan tugasan", "Memasak setiap episod", "Menyanyi lagu kebangsaan", "Bermain bola sahaja"],
+    answer: 0
+  },
+  {
+    q: "Siapakah yang sering digelar Nation's MC?",
+    options: ["Yoo Jae Suk", "Haha", "Gary", "Ji Suk Jin"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli yang terkenal dengan kekuatan fizikal?",
+    options: ["Kim Jong Kook", "Lee Kwang Soo", "Haha", "Ji Suk Jin"],
+    answer: 0
+  },
+  {
+    q: "Siapakah yang dikenali sebagai Big Nose Hyung?",
+    options: ["Ji Suk Jin", "Yoo Jae Suk", "Gary", "Haha"],
+    answer: 0
+  },
+  {
+    q: "Siapakah yang pernah digelar Asia Prince?",
+    options: ["Lee Kwang Soo", "Kim Jong Kook", "Gary", "Yang Se Chan"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama sebenar Haha?",
+    options: ["Ha Dong-hoon", "Kang Hee-gun", "Kim Jong-kook", "Ji Seok-jin"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli wanita yang dikenali sebagai Ace?",
+    options: ["Song Ji Hyo", "Jeon So Min", "Lee Da-hee", "Hong Jin-young"],
+    answer: 0
+  },
+  {
+    q: "Siapakah pasangan Monday Couple bersama Song Ji Hyo?",
+    options: ["Gary", "Haha", "Lee Kwang Soo", "Yang Se Chan"],
+    answer: 0
+  },
+  {
+    q: "Siapakah yang digelar Sparta Kook?",
+    options: ["Kim Jong Kook", "Yoo Jae Suk", "Ji Suk Jin", "Haha"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Song Ji Hyo?",
+    options: ["Song", "Kim", "Lee", "Park"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Jeon So Min?",
+    options: ["Jeon", "Choi", "Yoon", "Han"],
+    answer: 0
+  },
+  {
+    q: "Siapakah yang sering digelar Grasshopper?",
+    options: ["Yoo Jae Suk", "Kim Jong Kook", "Gary", "Haha"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli yang terkenal dengan gelaran Betrayer Giraffe?",
+    options: ["Lee Kwang Soo", "Ji Suk Jin", "Gary", "Song Ji Hyo"],
+    answer: 0
+  },
+  {
+    q: "Apakah pekerjaan Kim Jong Kook selain penghibur?",
+    options: ["Penyanyi", "Chef", "Doktor", "Pelukis"],
+    answer: 0
+  },
+  {
+    q: "Gary dikenali sebagai ahli yang mempunyai latar belakang apa?",
+    options: ["Rapper", "Pemain tenis", "Pelakon aksi", "Chef"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli yang nama pentasnya Haha?",
+    options: ["Ha Dong-hoon", "Kim Dong-hoon", "Lee Dong-hoon", "Park Dong-hoon"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Kim Jong Kook?",
+    options: ["Kim", "Lee", "Park", "Choi"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Yoo Jae Suk?",
+    options: ["Yoo", "Kim", "Song", "Kang"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Ji Suk Jin?",
+    options: ["Ji", "Jung", "Jin", "Jang"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Lee Kwang Soo?",
+    options: ["Lee", "Lim", "Kim", "Kwon"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Gary?",
+    options: ["Kang", "Kim", "Park", "Yoon"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli yang sering mengendalikan perbualan sebagai pengacara?",
+    options: ["Yoo Jae Suk", "Gary", "Lee Kwang Soo", "Song Ji Hyo"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli yang terkenal dengan imej kuat dan suka bersenam?",
+    options: ["Kim Jong Kook", "Ji Suk Jin", "Haha", "Gary"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli yang sering menjadi bahan usikan kerana nasib malang?",
+    options: ["Lee Kwang Soo", "Kim Jong Kook", "Song Ji Hyo", "Yoo Jae Suk"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli wanita yang pernah menyertai Running Man sejak awal rancangan?",
+    options: ["Song Ji Hyo", "Jeon So Min", "Jessi", "Lee Da-hee"],
+    answer: 0
+  },
+  {
+    q: "Jeon So Min terkenal sebagai seorang apa?",
+    options: ["Pelakon dan penghibur", "Atlet renang", "Penyanyi opera", "Chef"],
+    answer: 0
+  },
+  {
+    q: "Yang Se Chan menyertai Running Man sebagai apa?",
+    options: ["Ahli tetap", "Pengarah kamera", "Pengulas sukan", "Penerbit muzik"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Yang Se Chan?",
+    options: ["Yang", "Yoon", "Yoo", "Yeon"],
+    answer: 0
+  },
+  {
+    q: "Siapakah antara ahli yang dikenali sebagai penyanyi rap?",
+    options: ["Haha", "Ji Suk Jin", "Song Ji Hyo", "Yoo Jae Suk"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama panggilan Kim Jong Kook yang terkenal?",
+    options: ["Sparta Kook", "Grasshopper", "Big Nose", "Giraffe"],
+    answer: 0
+  },
+  {
+    q: "Apakah gelaran Lee Kwang Soo yang berkaitan haiwan?",
+    options: ["Giraffe", "Tiger", "Rabbit", "Lion"],
+    answer: 0
+  },
+  {
+    q: "Apakah gelaran Ji Suk Jin yang merujuk kepada hidung?",
+    options: ["Big Nose", "Small Nose", "Eagle Nose", "Red Nose"],
+    answer: 0
+  },
+  {
+    q: "Apakah gelaran Yoo Jae Suk yang berkaitan serangga?",
+    options: ["Grasshopper", "Butterfly", "Bee", "Ant"],
+    answer: 0
+  },
+  {
+    q: "Apakah gelaran hubungan Gary dan Song Ji Hyo?",
+    options: ["Monday Couple", "Tuesday Team", "Weekend Pair", "Friday Friends"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama rancangan ini dalam bahasa Korea?",
+    options: ["런닝맨", "무한도전", "놀면 뭐하니", "아는 형님"],
+    answer: 0
+  },
+  {
+    q: "Running Man mula ditayangkan pada dekad mana?",
+    options: ["1990-an", "2000-an", "2010-an", "2020-an"],
+    answer: 2
+  },
+  {
+    q: "Running Man ialah rancangan dari negara di benua mana?",
+    options: ["Asia", "Eropah", "Afrika", "Amerika Selatan"],
+    answer: 0
+  },
+  {
+    q: "Korea Selatan menggunakan mata wang apa?",
+    options: ["Won", "Yen", "Baht", "Yuan"],
+    answer: 0
+  },
+  {
+    q: "Apakah warna bendera Korea Selatan yang paling ketara?",
+    options: ["Putih", "Hijau", "Ungu", "Oren"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama tulisan Korea?",
+    options: ["Hangul", "Kanji", "Hiragana", "Katakana"],
+    answer: 0
+  },
+  {
+    q: "Apakah bandar terbesar dan ibu negara Korea Selatan?",
+    options: ["Seoul", "Jeju", "Daegu", "Gwangju"],
+    answer: 0
+  },
+  {
+    q: "Apakah jenis cabaran yang kerap muncul dalam Running Man?",
+    options: ["Permainan berkumpulan", "Ujian memandu sahaja", "Pertandingan memasak sahaja", "Perlawanan tinju profesional"],
+    answer: 0
+  },
+  {
+    q: "Dalam permainan tag nama, apakah yang biasanya perlu ditanggalkan?",
+    options: ["Tag nama lawan", "Kasut lawan", "Topi lawan", "Jam lawan"],
+    answer: 0
+  },
+  {
+    q: "Jika peserta gagal misi, apakah yang mungkin diterima?",
+    options: ["Hukuman", "Piala dunia", "Lesen memandu", "Pingat olimpik"],
+    answer: 0
+  },
+  {
+    q: "Apakah tujuan tetamu selebriti datang ke Running Man?",
+    options: ["Menyertai permainan dan misi", "Membaca berita", "Mengadili pilihan raya", "Mengajar matematik"],
+    answer: 0
+  },
+  {
+    q: "Apakah yang biasanya dipakai peserta pada bahagian belakang baju dalam permainan tag nama?",
+    options: ["Tag nama", "Beg sekolah", "Jubah", "Apron"],
+    answer: 0
+  },
+  {
+    q: "Running Man sering menjalankan penggambaran di mana?",
+    options: ["Lokasi berbeza", "Studio berita sahaja", "Hospital sahaja", "Lapangan terbang sahaja"],
+    answer: 0
+  },
+  {
+    q: "Apakah yang menjadikan Running Man menarik kepada penonton?",
+    options: ["Permainan, humor dan kerjasama", "Ramalan cuaca", "Kuliah akademik", "Ulasan saham"],
+    answer: 0
+  },
+  {
+    q: "Adakah Running Man sebuah rancangan realiti hiburan?",
+    options: ["Ya", "Tidak, rancangan berita", "Tidak, filem animasi", "Tidak, drama sejarah"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli asal yang juga pelakon?",
+    options: ["Song Joong Ki", "Yang Se Chan", "Jeon So Min", "Jessi"],
+    answer: 0
+  },
+  {
+    q: "Siapakah antara ahli asal yang juga penyanyi rap?",
+    options: ["Gary", "Ji Suk Jin", "Song Ji Hyo", "Yoo Jae Suk"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli yang pernah dikenali sebagai Prince of Asia?",
+    options: ["Lee Kwang Soo", "Haha", "Ji Suk Jin", "Kim Jong Kook"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Song Joong Ki?",
+    options: ["Song", "Kim", "Lee", "Park"],
+    answer: 0
+  },
+  {
+    q: "Song Joong Ki pernah menjadi ahli tetap pada bahagian awal rancangan?",
+    options: ["Ya", "Tidak pernah muncul", "Hanya menjadi hos", "Hanya menjadi pengarah"],
+    answer: 0
+  },
+  {
+    q: "Gary pernah menjadi ahli tetap Running Man?",
+    options: ["Ya", "Tidak", "Hanya tetamu sekali", "Hanya jurukamera"],
+    answer: 0
+  },
+  {
+    q: "Apakah hubungan Monday Couple dalam rancangan?",
+    options: ["Gandingan gurauan antara Gary dan Song Ji Hyo", "Pasangan adik-beradik", "Dua orang pengacara berita", "Pasangan dalam drama sejarah"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Haha dalam nama pentasnya?",
+    options: ["Ha", "Han", "Hwang", "Hong"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Gary?",
+    options: ["Kang", "Kwon", "Ko", "Koo"],
+    answer: 0
+  },
+  {
+    q: "Siapakah yang sering digelar Commander kerana kekuatannya?",
+    options: ["Kim Jong Kook", "Yoo Jae Suk", "Ji Suk Jin", "Gary"],
+    answer: 0
+  },
+  {
+    q: "Siapakah yang pernah dikenali sebagai Easy Brothers bersama Ji Suk Jin?",
+    options: ["Lee Kwang Soo", "Kim Jong Kook", "Song Ji Hyo", "Gary"],
+    answer: 0
+  },
+  {
+    q: "Apakah maksud maknae dalam konteks kumpulan Korea?",
+    options: ["Ahli paling muda", "Ketua kumpulan", "Ahli paling tinggi", "Ahli paling kuat"],
+    answer: 0
+  },
+  {
+    q: "Apakah maksud hyung dalam panggilan Korea oleh lelaki?",
+    options: ["Abang lelaki yang lebih tua", "Adik perempuan", "Guru sekolah", "Rakan sekerja muda"],
+    answer: 0
+  },
+  {
+    q: "Apakah maksud oppa dalam panggilan Korea oleh perempuan?",
+    options: ["Lelaki lebih tua yang rapat", "Adik lelaki", "Ibu saudara", "Rakan lebih muda"],
+    answer: 0
+  },
+  {
+    q: "Apakah jenis kandungan yang sering diselitkan dalam episod Running Man?",
+    options: ["Misi dan teka-teki", "Laporan ekonomi", "Tutorial membaiki kereta", "Kuliah sains"],
+    answer: 0
+  },
+  {
+    q: "Peserta Running Man biasanya bekerja secara apa dalam sesetengah misi?",
+    options: ["Berkumpulan", "Bersendirian sepanjang episod", "Sebagai penonton sahaja", "Sebagai kru kamera"],
+    answer: 0
+  },
+  {
+    q: "Apakah yang boleh diperoleh peserta selepas menang sesuatu misi?",
+    options: ["Mata atau ganjaran", "Sijil universiti", "Pasport baharu", "Lesen kapal terbang"],
+    answer: 0
+  },
+  {
+    q: "Apakah yang sering menentukan pemenang dalam sesuatu permainan?",
+    options: ["Peraturan misi", "Warna kasut", "Umur penonton", "Cuaca semata-mata"],
+    answer: 0
+  },
+  {
+    q: "Adakah tetamu jemputan boleh menyertai permainan Running Man?",
+    options: ["Ya", "Tidak", "Hanya melalui telefon", "Hanya sebagai penonton"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama panggilan Song Ji Hyo yang berkait dengan sifat berani?",
+    options: ["Ace", "Grasshopper", "Giraffe", "Big Nose"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli yang dikenali sebagai pelakon dan pernah menjadi ahli tetap?",
+    options: ["Lee Kwang Soo", "Hanya pengacara berita", "Hanya atlet", "Hanya penyanyi opera"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli yang dikenali sebagai Tiger kerana imej kuat?",
+    options: ["Kim Jong Kook", "Ji Suk Jin", "Gary", "Haha"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Gary dalam nama Kang Gary?",
+    options: ["Kang", "Kim", "Kwon", "Kwak"],
+    answer: 0
+  },
+  {
+    q: "Siapakah ahli yang sering dipanggil Jae Suk oleh rakan-rakannya?",
+    options: ["Yoo Jae Suk", "Kim Jong Kook", "Ji Suk Jin", "Haha"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama penuh Song Ji Hyo yang digunakan secara profesional?",
+    options: ["Song Ji-hyo", "Kim Ji-hyo", "Lee Ji-hyo", "Park Ji-hyo"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama penuh Jeon So Min yang digunakan secara profesional?",
+    options: ["Jeon So-min", "Jung So-min", "Kim So-min", "Song So-min"],
+    answer: 0
+  },
+  {
+    q: "Running Man mempunyai episod yang menampilkan tetamu terkenal?",
+    options: ["Ya", "Tidak", "Hanya haiwan", "Hanya watak animasi"],
+    answer: 0
+  },
+  {
+    q: "Apakah yang biasanya dilakukan ahli apabila menerima petunjuk?",
+    options: ["Menyelesaikan teka-teki atau mencari jawapan", "Terus pulang", "Menukar saluran TV", "Menutup kamera"],
+    answer: 0
+  },
+  {
+    q: "Apakah kemahiran yang berguna dalam permainan Running Man?",
+    options: ["Kerjasama dan strategi", "Memasak sahaja", "Melukis potret sahaja", "Memandu kapal terbang"],
+    answer: 0
+  },
+  {
+    q: "Apakah yang sering berlaku apabila ahli saling mengusik?",
+    options: ["Situasi lucu", "Siaran berita terganggu", "Permainan terus dibatalkan", "Semua peserta pulang"],
+    answer: 0
+  },
+  {
+    q: "Adakah Running Man sebuah program sukan profesional?",
+    options: ["Bukan, ia rancangan hiburan", "Ya, liga bola sepak", "Ya, kejohanan tenis", "Ya, perlumbaan kereta"],
+    answer: 0
+  },
+  {
+    q: "Apakah yang dimaksudkan dengan mission dalam rancangan?",
+    options: ["Tugasan yang perlu diselesaikan", "Waktu rehat", "Iklan produk", "Nama kamera"],
+    answer: 0
+  },
+  {
+    q: "Apakah maksud guest dalam episod rancangan?",
+    options: ["Tetamu jemputan", "Pengarah muzik", "Penonton di rumah", "Jurubahasa sahaja"],
+    answer: 0
+  },
+  {
+    q: "Running Man berasal dari industri hiburan negara mana?",
+    options: ["Korea Selatan", "Malaysia", "Singapura", "Vietnam"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Gary dalam ejaan romanisasi?",
+    options: ["Kang", "Gang", "Gong", "Kangh"],
+    answer: 0
+  },
+  {
+    q: "Siapakah yang sering terkenal dengan reaksi lucu dan ekspresi muka?",
+    options: ["Lee Kwang Soo", "Hanya jurukamera", "Pengadil luar", "Penyunting"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Song Ji Hyo dalam ejaan romanisasi?",
+    options: ["Song", "Sung", "Seong", "Shong"],
+    answer: 0
+  },
+  {
+    q: "Apakah nama keluarga Jeon So Min dalam ejaan romanisasi?",
+    options: ["Jeon", "Jun", "Chun", "Jin"],
+    answer: 0
+  },
+  {
+    q: "Apakah yang biasanya dipakai ahli untuk menunjukkan nama masing-masing dalam permainan?",
+    options: ["Tag nama", "Lencana sekolah", "Kad bank", "Tiket bas"],
+    answer: 0
+  },
+  {
+    q: "Apakah yang perlu dilakukan untuk memenangi banyak misi?",
+    options: ["Ikut peraturan dan bekerjasama", "Mengabaikan arahan", "Keluar dari lokasi", "Menukar rancangan"],
+    answer: 0
+  },
+  {
+    q: "Running Man terkenal di peringkat antarabangsa sebagai rancangan dari mana?",
+    options: ["Korea Selatan", "Kanada", "Brazil", "Mesir"],
+    answer: 0
+  },
+  {
+    q: "Apakah yang menjadikan ahli Running Man dikenali sebagai satu pasukan?",
+    options: ["Mereka muncul bersama dalam rancangan", "Mereka tinggal di sekolah yang sama", "Mereka semua adik-beradik", "Mereka semua atlet bola sepak"],
+    answer: 0
+  },
+  {
+    q: "Siapakah antara nama berikut ialah ahli Running Man?",
+    options: ["Haha", "Tom Cruise", "Jackie Chan", "Lionel Messi"],
+    answer: 0
+  },
+  {
+    q: "Siapakah antara nama berikut ialah ahli Running Man?",
+    options: ["Song Ji Hyo", "Taylor Swift", "Ariana Grande", "Emma Watson"],
+    answer: 0
+  },
+  {
+    q: "Siapakah antara nama berikut ialah ahli Running Man?",
+    options: ["Ji Suk Jin", "Cristiano Ronaldo", "Ed Sheeran", "BTS V"],
+    answer: 0
+  },
+  {
+    q: "Siapakah antara nama berikut ialah ahli Running Man?",
+    options: ["Yang Se Chan", "Naruto", "Spider-Man", "Harry Potter"],
+    answer: 0
   }
 ],
   "medium": [
