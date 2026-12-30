@@ -1313,3 +1313,34 @@ const QUESTION_BANK = {
     difficulty: "Susah"
   },
 ];
+
+const QUESTION_BANK = {
+  easy: questions
+    .filter(q => q.difficulty === "Mudah")
+    .map(q => ({
+      q: q.question,
+      options: q.options,
+      correct: q.correct,
+      level: "Mudah"
+    })),
+
+  medium: questions
+    .filter(q => q.difficulty === "Sederhana")
+    .map(q => ({
+      q: q.question,
+      options: q.options,
+      correct: q.correct,
+      level: "Sederhana"
+    })),
+
+  hard: questions
+    .filter(q => q.difficulty === "Susah")
+    .map(q => ({
+      q: q.question,
+      options: q.options,
+      correct: q.correct,
+      level: "Susah"
+    }))
+};
+
+
