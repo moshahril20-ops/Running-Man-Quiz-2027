@@ -232,6 +232,726 @@ const QUESTION_BANK = {
     correct: 0,
     difficulty: "Mudah"
   }
+  {
+    question: "Siapakah ahli Running Man yang digelar Yoo-mes Bond?",
+    options: ["Yoo Jae-suk", "Kim Jong-kook", "Haha", "Lee Kwang-soo"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal dengan nama panggilan Kwang-soo?",
+    options: ["Lee Kwang-soo", "Yang Se-chan", "Ji Suk-jin", "Gary"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang pernah menjadi penyanyi rap?",
+    options: ["Gary", "Ji Suk-jin", "Song Ji-hyo", "Jeon So-min"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah warna yang sering dikaitkan dengan pasukan Running Man dalam permainan?",
+    options: ["Biru", "Merah", "Hijau", "Kuning"],
+    correct: 1,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang digelar Sparta?",
+    options: ["Kim Jong-kook", "Haha", "Yoo Jae-suk", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah bekas ahli Running Man yang juga pelakon terkenal?",
+    options: ["Song Joong-ki", "Park Seo-joon", "Lee Min-ho", "Kim Soo-hyun"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal dengan gelaran Mong Ji?",
+    options: ["Song Ji-hyo", "Jeon So-min", "Haha", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang mempunyai nama pentas Haha?",
+    options: ["Ha Dong-hoon", "Kang Hee-gun", "Kim Jong-kook", "Yang Se-chan"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang sering digelar Ji-hyo?",
+    options: ["Song Ji-hyo", "Jeon So-min", "Kim Ji-won", "Park Min-young"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah jenis rancangan Running Man?",
+    options: ["Variety show", "Berita", "Dokumentari sejarah", "Program memasak"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang pernah menjadi anggota tetap sejak episod pertama?",
+    options: ["Kim Jong-kook", "Jeon So-min", "Yang Se-chan", "Yoo Jae-suk"],
+    correct: 3,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang dikenali sebagai Big Nose Hyung?",
+    options: ["Ji Suk-jin", "Haha", "Gary", "Lee Kwang-soo"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang pernah menjadi pasangan Monday Couple?",
+    options: ["Gary dan Song Ji-hyo", "Haha dan Jeon So-min", "Yoo Jae-suk dan Song Ji-hyo", "Kim Jong-kook dan Jeon So-min"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal dengan kekuatan otot?",
+    options: ["Kim Jong-kook", "Ji Suk-jin", "Haha", "Gary"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah pelawak yang dikenali sebagai MC Nasional Korea?",
+    options: ["Yoo Jae-suk", "Ji Suk-jin", "Haha", "Yang Se-chan"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang pernah meninggalkan rancangan pada tahun 2021?",
+    options: ["Lee Kwang-soo", "Gary", "Song Joong-ki", "Haha"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli wanita yang menyertai Running Man pada tahun 2017?",
+    options: ["Jeon So-min", "Song Ji-hyo", "Jessi", "Kang Han-na"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli lelaki yang menyertai Running Man pada tahun 2017?",
+    options: ["Yang Se-chan", "Lee Kwang-soo", "Gary", "Song Joong-ki"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama keluarga Yoo Jae-suk?",
+    options: ["Yoo", "Kim", "Lee", "Park"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang digelar Asia Prince?",
+    options: ["Lee Kwang-soo", "Kim Jong-kook", "Haha", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang terkenal dengan gelaran Haroro?",
+    options: ["Haha", "Gary", "Yoo Jae-suk", "Yang Se-chan"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama keluarga Kim Jong-kook?",
+    options: ["Kim", "Lee", "Choi", "Park"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang pernah menjadi ahli kumpulan Leessang?",
+    options: ["Gary", "Haha", "Ji Suk-jin", "Kim Jong-kook"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang dikenali sebagai Ace dalam Running Man?",
+    options: ["Song Ji-hyo", "Jeon So-min", "Haha", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Running Man ditayangkan di Korea Selatan melalui saluran apa?",
+    options: ["SBS", "KBS", "MBC", "JTBC"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah permainan yang sering menjadi identiti Running Man?",
+    options: ["Mencabut name tag", "Bermain catur", "Memasak kek", "Bermain golf"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang mempunyai nama pentas Gary?",
+    options: ["Kang Hee-gun", "Ha Dong-hoon", "Kim Jong-kook", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang pernah menjadi pelakon drama?",
+    options: ["Lee Kwang-soo", "Semua jawapan di atas", "Song Ji-hyo", "Jeon So-min"],
+    correct: 1,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang dikenali sebagai Commander?",
+    options: ["Kim Jong-kook", "Gary", "Haha", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah bahasa utama yang digunakan dalam Running Man?",
+    options: ["Bahasa Korea", "Bahasa Jepun", "Bahasa Mandarin", "Bahasa Thai"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+      {
+    question: "Siapakah ahli Running Man yang terkenal dengan gelaran Yoo-mes Bond?",
+    options: ["Yoo Jae-suk", "Haha", "Kim Jong-kook", "Gary"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang mempunyai nama panggilan Kwang-vatar?",
+    options: ["Lee Kwang-soo", "Ji Suk-jin", "Yang Se-chan", "Haha"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang pernah menjadi pasangan Monday Couple bersama Song Ji-hyo?",
+    options: ["Gary", "Yoo Jae-suk", "Haha", "Kim Jong-kook"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal sebagai pelawak dan pengacara?",
+    options: ["Yoo Jae-suk", "Lee Kwang-soo", "Gary", "Song Ji-hyo"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah gelaran Kim Jong-kook yang berkaitan dengan kekuatan fizikalnya?",
+    options: ["Sparta-kook", "Haroro", "Grasshopper", "Asia Prince"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah bekas ahli Running Man yang dikenali sebagai pelakon dan pernah digelar Prince of Asia?",
+    options: ["Lee Kwang-soo", "Gary", "Song Joong-ki", "Lizzy"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang mempunyai nama pentas Haha?",
+    options: ["Ha Dong-hoon", "Kang Hee-gun", "Ji Suk-jin", "Yang Se-chan"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli wanita Running Man yang terkenal dengan gelaran Ace?",
+    options: ["Song Ji-hyo", "Jeon So-min", "Kang Han-na", "Jessi"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama keluarga Gary?",
+    options: ["Kang", "Kim", "Lee", "Park"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang digelar Big Nose Hyung?",
+    options: ["Ji Suk-jin", "Yoo Jae-suk", "Haha", "Kim Jong-kook"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang dikenali sebagai Grasshopper?",
+    options: ["Yoo Jae-suk", "Gary", "Lee Kwang-soo", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Running Man merupakan rancangan hiburan dari negara mana?",
+    options: ["Korea Selatan", "Jepun", "China", "Vietnam"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama rancangan yang menampilkan permainan dan misi berkumpulan ini?",
+    options: ["Running Man", "Music Bank", "Show! Music Core", "Produce 101"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang pernah menjadi anggota tetap Running Man dan merupakan penyanyi rap?",
+    options: ["Gary", "Ji Suk-jin", "Song Ji-hyo", "Jeon So-min"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal dengan gelaran Mong Ji?",
+    options: ["Song Ji-hyo", "Jeon So-min", "Haha", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang menyertai Running Man pada tahun 2017 bersama Jeon So-min?",
+    options: ["Yang Se-chan", "Gary", "Lee Kwang-soo", "Song Joong-ki"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama keluarga Jeon So-min?",
+    options: ["Jeon", "Kim", "Lee", "Song"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal dengan gelaran Commander?",
+    options: ["Kim Jong-kook", "Haha", "Gary", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah permainan ikonik yang sering dimainkan dalam Running Man?",
+    options: ["Name tag ripping", "Bermain bola sepak sahaja", "Memasak", "Bermain golf"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang terkenal dengan nama panggilan Haroro?",
+    options: ["Haha", "Yoo Jae-suk", "Gary", "Lee Kwang-soo"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama keluarga Song Ji-hyo?",
+    options: ["Song", "Kim", "Jeon", "Lee"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang dikenali sebagai Asia Prince?",
+    options: ["Lee Kwang-soo", "Kim Jong-kook", "Yoo Jae-suk", "Yang Se-chan"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang merupakan penyanyi solo dan bekas anggota Turbo?",
+    options: ["Kim Jong-kook", "Gary", "Haha", "Yoo Jae-suk"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah pengacara yang sering digelar MC Nasional Korea?",
+    options: ["Yoo Jae-suk", "Ji Suk-jin", "Yang Se-chan", "Haha"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang pernah meninggalkan Running Man pada tahun 2016?",
+    options: ["Gary", "Lee Kwang-soo", "Song Joong-ki", "Jeon So-min"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang meninggalkan rancangan pada tahun 2021?",
+    options: ["Lee Kwang-soo", "Gary", "Haha", "Kim Jong-kook"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama saluran televisyen yang menyiarkan Running Man?",
+    options: ["SBS", "KBS", "MBC", "tvN"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang dikenali sebagai Monday Boyfriend dalam Monday Couple?",
+    options: ["Gary", "Haha", "Lee Kwang-soo", "Yang Se-chan"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli wanita yang menyertai Running Man pada tahun 2017?",
+    options: ["Jeon So-min", "Song Ji-hyo", "Jessi", "Lee Hyori"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah jenis program Running Man?",
+    options: ["Variety show", "Drama bersiri", "Berita", "Dokumentari alam"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+      {
+    question: "Siapakah ahli Running Man yang terkenal dengan gelaran Sparta-kook?",
+    options: ["Kim Jong-kook", "Yoo Jae-suk", "Haha", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang pernah digelar Kwang-soo dalam rancangan ini?",
+    options: ["Lee Kwang-soo", "Yang Se-chan", "Gary", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama keluarga Haha?",
+    options: ["Ha", "Kim", "Lee", "Park"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal dengan gelaran Grasshopper?",
+    options: ["Yoo Jae-suk", "Kim Jong-kook", "Gary", "Haha"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang dikenali sebagai Big Nose Hyung?",
+    options: ["Ji Suk-jin", "Lee Kwang-soo", "Haha", "Yang Se-chan"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli wanita Running Man yang dikenali sebagai Ace?",
+    options: ["Song Ji-hyo", "Jeon So-min", "Jessi", "Kang Han-na"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama kumpulan muzik Gary bersama Gil?",
+    options: ["Leessang", "Turbo", "Shinhwa", "H.O.T."],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal dengan gelaran Asia Prince?",
+    options: ["Lee Kwang-soo", "Kim Jong-kook", "Haha", "Yoo Jae-suk"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang pernah menjadi ahli kumpulan Turbo?",
+    options: ["Kim Jong-kook", "Gary", "Haha", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang dikenali dengan nama panggilan Haroro?",
+    options: ["Haha", "Gary", "Lee Kwang-soo", "Yoo Jae-suk"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama keluarga Lee Kwang-soo?",
+    options: ["Lee", "Kim", "Song", "Jeon"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang pernah menjadi pasangan Monday Couple bersama Song Ji-hyo?",
+    options: ["Gary", "Kim Jong-kook", "Haha", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Running Man mula ditayangkan pada tahun berapa?",
+    options: ["2008", "2009", "2010", "2011"],
+    correct: 2,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama keluarga Yang Se-chan?",
+    options: ["Yang", "Kim", "Lee", "Park"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang terkenal dengan gelaran Commander?",
+    options: ["Kim Jong-kook", "Yoo Jae-suk", "Gary", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah bekas ahli Running Man yang merupakan pelakon drama Descendants of the Sun?",
+    options: ["Song Joong-ki", "Lee Kwang-soo", "Gary", "Haha"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli wanita Running Man yang nama sebenarnya Cheon Soo-yeon?",
+    options: ["Song Ji-hyo", "Jeon So-min", "Jessi", "Lee Hyori"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang pernah digelar Yoo-mes Bond?",
+    options: ["Yoo Jae-suk", "Kim Jong-kook", "Haha", "Gary"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah bahasa utama rancangan Running Man?",
+    options: ["Korea", "Jepun", "Mandarin", "Inggeris"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang dikenali sebagai Kkang Kkang?",
+    options: ["Yang Se-chan", "Kim Jong-kook", "Gary", "Haha"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang pernah menjadi pelakon dan model?",
+    options: ["Lee Kwang-soo", "Kim Jong-kook", "Gary", "Haha"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang sering menjadi sasaran usikan ahli lain kerana nasib malangnya?",
+    options: ["Lee Kwang-soo", "Kim Jong-kook", "Song Ji-hyo", "Haha"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama rancangan hiburan Korea yang mempunyai permainan mencabut name tag?",
+    options: ["Running Man", "Music Bank", "I Live Alone", "Show Me the Money"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal sebagai penyanyi rap dan pelawak?",
+    options: ["Haha", "Song Ji-hyo", "Jeon So-min", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang dikenali sebagai Monday Couple bersama Gary?",
+    options: ["Song Ji-hyo", "Jeon So-min", "Kang Han-na", "Jessi"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang terkenal dengan gelaran National MC?",
+    options: ["Yoo Jae-suk", "Kim Jong-kook", "Lee Kwang-soo", "Yang Se-chan"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang mempunyai nama pentas Gary?",
+    options: ["Kang Hee-gun", "Ha Dong-hoon", "Kim Jong-kook", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama keluarga Ji Suk-jin?",
+    options: ["Ji", "Kim", "Lee", "Park"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal dengan gelaran Ace dan kemahiran permainan?",
+    options: ["Song Ji-hyo", "Haha", "Ji Suk-jin", "Gary"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang berasal daripada kumpulan Leessang?",
+    options: ["Gary", "Haha", "Kim Jong-kook", "Yoo Jae-suk"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+      {
+    question: "Siapakah ahli Running Man yang digelar Dancing King dalam beberapa misi tarian?",
+    options: ["Yoo Jae-suk", "Ji Suk-jin", "Gary", "Kim Jong-kook"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang dikenali sebagai Sparta-kook?",
+    options: ["Kim Jong-kook", "Haha", "Lee Kwang-soo", "Yang Se-chan"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli wanita Running Man yang mempunyai nama pentas Song Ji-hyo?",
+    options: ["Cheon Soo-yeon", "Jeon So-min", "Kim Ji-won", "Park Min-young"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang dikenali sebagai Haroro?",
+    options: ["Haha", "Gary", "Ji Suk-jin", "Yoo Jae-suk"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang pernah menjadi anggota tetap bersama Gary dan Song Joong-ki sejak awal rancangan?",
+    options: ["Yoo Jae-suk", "Jeon So-min", "Yang Se-chan", "Kang Han-na"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama saluran televisyen Running Man?",
+    options: ["SBS", "KBS", "MBC", "JTBC"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang pernah digelar Asia Prince?",
+    options: ["Lee Kwang-soo", "Kim Jong-kook", "Haha", "Gary"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang dikenali sebagai Big Nose Hyung?",
+    options: ["Ji Suk-jin", "Yang Se-chan", "Haha", "Kim Jong-kook"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama keluarga Gary?",
+    options: ["Kang", "Ha", "Kim", "Lee"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang merupakan penyanyi rap?",
+    options: ["Gary", "Song Ji-hyo", "Jeon So-min", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang terkenal dengan gelaran Grasshopper?",
+    options: ["Yoo Jae-suk", "Lee Kwang-soo", "Haha", "Gary"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli wanita Running Man yang digelar Ace?",
+    options: ["Song Ji-hyo", "Jeon So-min", "Jessi", "Kang Han-na"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang pernah menjadi pasangan Monday Couple bersama Song Ji-hyo?",
+    options: ["Gary", "Haha", "Ji Suk-jin", "Yang Se-chan"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama sebenar Haha?",
+    options: ["Ha Dong-hoon", "Kang Hee-gun", "Kim Jong-kook", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang terkenal dengan gelaran Commander?",
+    options: ["Kim Jong-kook", "Yoo Jae-suk", "Gary", "Haha"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang meninggalkan rancangan pada tahun 2016?",
+    options: ["Gary", "Lee Kwang-soo", "Song Joong-ki", "Jeon So-min"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang meninggalkan rancangan pada tahun 2021?",
+    options: ["Lee Kwang-soo", "Gary", "Song Joong-ki", "Lizzy"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah dua ahli baharu yang menyertai Running Man pada tahun 2017?",
+    options: ["Jeon So-min dan Yang Se-chan", "Gary dan Song Joong-ki", "Haha dan Ji Suk-jin", "Song Ji-hyo dan Lee Kwang-soo"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah jenis rancangan Running Man?",
+    options: ["Rancangan variety", "Berita", "Drama sejarah", "Program memasak"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah permainan yang sinonim dengan Running Man?",
+    options: ["Mencabut name tag", "Bermain golf", "Memasak nasi", "Bermain catur"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli yang terkenal dengan gelaran Kwang-vatar?",
+    options: ["Lee Kwang-soo", "Gary", "Haha", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah nama kumpulan muzik Kim Jong-kook sebelum menjadi penyanyi solo?",
+    options: ["Turbo", "Leessang", "Shinhwa", "H.O.T."],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang mempunyai nama keluarga Yang?",
+    options: ["Yang Se-chan", "Kim Jong-kook", "Lee Kwang-soo", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal sebagai MC Nasional Korea?",
+    options: ["Yoo Jae-suk", "Haha", "Gary", "Lee Kwang-soo"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang juga dikenali sebagai Mong Ji?",
+    options: ["Song Ji-hyo", "Jeon So-min", "Haha", "Ji Suk-jin"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah bekas ahli Running Man yang pernah menjadi anggota kumpulan Leessang?",
+    options: ["Gary", "Song Joong-ki", "Lizzy", "Lee Kwang-soo"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal dengan kekuatan fizikal?",
+    options: ["Kim Jong-kook", "Ji Suk-jin", "Yoo Jae-suk", "Gary"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Apakah bahasa yang digunakan oleh ahli Running Man?",
+    options: ["Bahasa Korea", "Bahasa Jepun", "Bahasa Thai", "Bahasa Perancis"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Siapakah ahli Running Man yang terkenal dengan gelaran Monday Boyfriend?",
+    options: ["Gary", "Haha", "Kim Jong-kook", "Lee Kwang-soo"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
+  {
+    question: "Running Man merupakan rancangan hiburan dari negara mana?",
+    options: ["Korea Selatan", "China", "Jepun", "Singapura"],
+    correct: 0,
+    difficulty: "Mudah"
+  },
       {
     question: "Pada tahun berapakah Running Man mula ditayangkan?",
     options: ["2009", "2010", "2011", "2012"],
