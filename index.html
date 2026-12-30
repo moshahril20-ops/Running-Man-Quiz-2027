@@ -338,13 +338,15 @@ function toggleSound(){
 /* SOUND EFFECT JAWAPAN */
 function playSFX(id){
   const audio=document.getElementById(id);
+
   if(!audio)return;
 
-  audio.pause();
+  audio.volume=1;
+  audio.muted=false;
   audio.currentTime=0;
 
   audio.play().catch(error=>{
-    console.log('Audio tidak dapat dimainkan:',error);
+    console.log('Audio gagal dimainkan:',error);
   });
 }
 
