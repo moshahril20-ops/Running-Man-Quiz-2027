@@ -376,6 +376,60 @@ function startQuiz(){
     !window.QUESTION_BANK ||
     !Array.isArray(QUESTION_BANK.easy) ||
     !Array.isArray(QUESTION_BANK.medium) ||
+    !Array.isArray(QUESTION_BANK.hard)
+  ){
+    alert('Bank soalan tidak lengkap.');
+    return;
+  }
+
+  // Rekod soalan yang sudah dipilih
+  const used=new Set();
+
+  function takeUnique(list,total){
+    const result=shuffle(list).filter(q=>{
+      const key=q.q.trim().toLowerCase()
+        .replace(/\s+/g,' ');
+
+      if(used.has(key)) return false;
+
+      used.add(key);
+      return true;
+    });
+
+    return result.slice(0,total);
+  }
+
+  // Pilih soalan tanpa pengulangan
+  const easy=takeUnique(QUESTION_BANK.easy,15);
+  const medium=takeUnique(QUESTION_BANK.medium,15);
+  const hard=takeUnique(QUESTION_BANK.hard,20);
+
+  if(
+    easy.length<15 ||
+    medium.length<15 ||
+    hard.length<20
+  ){
+    alert('Soalan unik tidak mencukupi. Sila tambah soalan dalam questions.js.');
+    return;
+  }
+
+  game=[
+    ...easy,
+    ...medium,
+    ...hard
+  ];
+
+  at=0;
+  score=0;
+
+  show('quiz');
+  render();
+}
+
+  if(
+    !window.QUESTION_BANK ||
+    !Array.isArray(QUESTION_BANK.easy) ||
+    !Array.isArray(QUESTION_BANK.medium) ||
     !Array.isArray(QUESTION_BANK.hard) ||
     QUESTION_BANK.easy.length<15 ||
     QUESTION_BANK.medium.length<15 ||
