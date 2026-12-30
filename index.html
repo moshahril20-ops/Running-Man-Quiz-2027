@@ -372,7 +372,7 @@ function startQuiz(){
   let remain=until-Date.now();
 
   if(remain>0){
-    alert('Sila tunggu '+Math.ceil(remain/1000)+' saat sebelum cuba lagi.');
+    showNotice('Sila tunggu '+Math.ceil(remain/1000)+' saat sebelum cuba lagi.');
     return;
   }
 
