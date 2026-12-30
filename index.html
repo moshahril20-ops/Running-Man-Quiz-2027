@@ -240,10 +240,19 @@ video{
 <section id="moments" class="screen">
   <main class="panel">
     <h2>Video Momen Running Man</h2>
-    <video controls playsinline preload="metadata">
+
+    <video id="runningVideo" controls playsinline preload="metadata">
       <source src="assets/running-man-moments.mp4" type="video/mp4">
       Pelayar anda tidak menyokong video.
     </video>
+
+    <div class="video-navigation">
+      <button class="video-arrow" onclick="previousVideo()">❮</button>
+      <button class="video-arrow" onclick="nextVideo()">❯</button>
+    </div>
+
+    <p id="videoNumber" class="center muted">Video 1 / 2</p>
+
     <button class="btn alt" onclick="show('menu')">KEMBALI</button>
   </main>
 </section>
@@ -590,6 +599,36 @@ document.addEventListener('click', function(e) {
 
   setTimeout(()=>box.remove(),3000);
   }
+
+  // SENARAI VIDEO RUNNING MAN
+const runningVideos = [
+  'assets/running-man-moments.mp4',
+  'assets/running-man-moments-2.mp4'
+];
+
+let currentVideo = 0;
+
+function changeVideo(){
+  const video = document.getElementById('runningVideo');
+
+  video.pause();
+  video.src = runningVideos[currentVideo];
+  video.load();
+
+  document.getElementById('videoNumber').textContent =
+    'Video ' + (currentVideo + 1) + ' / ' + runningVideos.length;
+}
+
+function nextVideo(){
+  currentVideo = (currentVideo + 1) % runningVideos.length;
+  changeVideo();
+}
+
+function previousVideo(){
+  currentVideo =
+    (currentVideo - 1 + runningVideos.length) % runningVideos.length;
+  changeVideo();
+}
   
 </script>
 
