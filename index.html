@@ -307,8 +307,8 @@ function show(id){
 
   if(id==='menu' && soundOn){
     audio.play().catch(()=>{});
-  }else{
-    audio.pause();
+  }else if(id==='moments'){
+  audio.pause();
   }
 
   if(id!=='moments'){
