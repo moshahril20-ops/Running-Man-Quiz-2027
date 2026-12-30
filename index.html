@@ -426,32 +426,6 @@ function startQuiz(){
   render();
 }
 
-  if(
-    !window.QUESTION_BANK ||
-    !Array.isArray(QUESTION_BANK.easy) ||
-    !Array.isArray(QUESTION_BANK.medium) ||
-    !Array.isArray(QUESTION_BANK.hard) ||
-    QUESTION_BANK.easy.length<15 ||
-    QUESTION_BANK.medium.length<15 ||
-    QUESTION_BANK.hard.length<20
-  ){
-    alert('Bank soalan tidak lengkap. Sila semak questions.js.');
-    return;
-  }
-
-  game=[
-    ...shuffle(QUESTION_BANK.easy).slice(0,15),
-    ...shuffle(QUESTION_BANK.medium).slice(0,15),
-    ...shuffle(QUESTION_BANK.hard).slice(0,20)
-  ];
-
-  at=0;
-  score=0;
-
-  show('quiz');
-  render();
-}
-
 /* PAPAR SOALAN */
 function render(){
   clearInterval(tick);
