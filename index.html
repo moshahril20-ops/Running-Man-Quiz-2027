@@ -567,6 +567,30 @@ document.addEventListener('click', function(e) {
   sound.currentTime = 0;
   sound.play().catch(() => {});
 });
+
+  function showNotice(message){
+  const box = document.createElement('div');
+  box.textContent = message;
+
+  Object.assign(box.style,{
+    position:'fixed',
+    top:'40%',
+    left:'10%',
+    width:'80%',
+    padding:'20px',
+    background:'#0756c9',
+    color:'white',
+    textAlign:'center',
+    borderRadius:'15px',
+    fontSize:'18px',
+    zIndex:'99999',
+    boxShadow:'0 4px 15px #000'
+  });
+
+  document.body.appendChild(box);
+
+  setTimeout(()=>box.remove(),3000);
+  }
   
 </script>
 
