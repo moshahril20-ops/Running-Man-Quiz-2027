@@ -247,8 +247,13 @@ video{
     </video>
 
     <div class="video-navigation">
-      <button class="video-arrow" onclick="previousVideo()">❮</button>
-      <button class="video-arrow" onclick="nextVideo()">❯</button>
+  <button class="video-arrow" onclick="previousVideo()" aria-label="Video sebelumnya">
+    <span class="arrow-icon">❮</span>
+  </button>
+
+  <button class="video-arrow" onclick="nextVideo()" aria-label="Video seterusnya">
+    <span class="arrow-icon">❯</span>
+  </button>
     </div>
 
     <p id="videoNumber" class="center muted">Video 1 / 2</p>
